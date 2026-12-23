@@ -14,13 +14,13 @@ jobs:
       - uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&bg_color=050816&title_color=00e5ff&text_color=b8d8ff&icon_color=0a84ff&border_color=0a84ff
+          options: username=${{ github.repository_owner }}&show_icons=true&card_width=495&border_radius=4&bg_color=050816&title_color=00e5ff&text_color=b8d8ff&icon_color=ff7fa8&border_color=0a84ff
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
       - uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&bg_color=050816&title_color=00e5ff&text_color=b8d8ff&icon_color=0a84ff&border_color=0a84ff
+          options: username=${{ github.repository_owner }}&layout=compact&card_width=495&border_radius=4&bg_color=050816&title_color=00e5ff&text_color=b8d8ff&icon_color=ff7fa8&border_color=0a84ff
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
       - name: Commit cards
