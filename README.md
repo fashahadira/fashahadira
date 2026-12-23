@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/night-hero.gif" width="100%" alt="Multimedia Design Student. Hi, my name is Paca! A cute pixel cat under a starry night sky. Be welcome!" />
+<img src="./assets/night-frame.gif" width="100%" alt="Multimedia Design Student. Hi, my name is Paca! A cute pixel cat under a starry night sky. Be welcome!" />
 
 <br>
 
