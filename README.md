@@ -41,7 +41,7 @@ Currently learning programming and exploring creative technologies
 <img src="./profile/stats.svg" height="170" alt="GitHub statistics" />
 <img src="./profile/top-langs.svg" height="170" alt="Most used languages" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=fashahadira&bg_color=050816&color=00e5ff&line=0a84ff&point=ff7fa8&area=true&area_color=0a84ff&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Contribution activity" />
+<img src="https://activity-graph.vercel.app/graph?username=fashahadira&bg_color=050816&color=00e5ff&line=0a84ff&point=ff7fa8&area=true&area_color=0a84ff&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Contribution activity" />
 
 <br><br>
 
