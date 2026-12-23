@@ -1,22 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&section=header&color=0:0B3D91,100:0A84FF&height=120" width="100%" alt="" />
+<img src="./assets/night-hero.gif" width="100%" alt="Multimedia Design Student. Hi, my name is Paca! A cute pixel cat under a starry night sky. Be welcome!" />
 
 <br>
 
-**Multimedia Design Student**<br>
-<sub>Hi, my name is Paca!</sub><br>
 <img src="https://komarev.com/ghpvc/?username=fashahadira&label=PROFILE+VISITS&color=0b1b4d&style=pixel" alt="Profile visits" />
-
-<br><br><br>
-
-<img src="./assets/cute-cat.gif" width="230" alt="A cute pixel cat with a floating heart" />
-
-<sub>meow ♡</sub>
-
-<img src="https://readme-typing-svg.demolab.com/?font=Space+Mono&size=20&color=FF7FA8&center=true&vCenter=true&width=500&height=36&duration=2500&pause=2000&lines=Be%20welcome%21" alt="Be welcome!" />
-
-<br>
 
 <details>
 <summary><b>More Info</b></summary>
@@ -48,9 +36,5 @@ Currently learning programming and exploring creative technologies
 <sub>Thanks for visiting, see you soon ♡</sub>
 
 </details>
-
-<br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&color=0:0B3D91,100:0A84FF&height=120" width="100%" alt="" />
 
 </div>
